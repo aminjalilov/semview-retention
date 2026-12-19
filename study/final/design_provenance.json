@@ -1,0 +1,11 @@
+{
+  "recorded_plan_file_sha256": "d0b6eaf41c40a3937f549d1139369f0231e3a93e878b3adbe0bf7502fca48e7b",
+  "recorded_manifest_file_sha256": "f6bb7b08214623f3cff5e5de3e047ccc16006afceec62b41bf1f7dafbc339dee",
+  "recorded_manifest_body_sha256": "59e1a89659c69140f01709618b749a7492d061d3d42200c60887a99d56b10edd",
+  "stable_design_components_sha256": {
+    "traces": "8fee4af5426037760c401ec566b55479ac142ad94b2f5d54842e57fe4517120a",
+    "cells": "065d017aa11a7a36d87eec15c40dee18f287400feaa49432460ed869606404ee",
+    "policies": "6f17cd835493586f9c3df43a35f4d92cc44469a83a1f2765cdbde35455c74d81",
+    "runs": "bdaaaefda2dc3a95042bf6eeaa8e45316ba1f7fa4ae8ea7555a2a97cf44b0642"
+  }
+}

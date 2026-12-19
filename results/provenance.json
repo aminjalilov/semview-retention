@@ -1,0 +1,668 @@
+{
+  "analysis": {
+    "bootstrap_draws": 20000,
+    "bootstrap_rng": "NumPy default_rng (PCG64)",
+    "bootstrap_seed": 2701946185,
+    "interval_quantiles": [
+      0.025,
+      0.975
+    ],
+    "lead": "ext:retirement-cutoff",
+    "numpy_version": "1.26.4",
+    "pin": "ext:pin",
+    "regular_families": [
+      "spaced4",
+      "report5",
+      "monitor4"
+    ],
+    "regular_weights": {
+      "monitor4": 0.5,
+      "report5": 0.25,
+      "spaced4": 0.25
+    }
+  },
+  "design": {
+    "cells": [
+      {
+        "baseline": "none",
+        "dataset": "goemotions",
+        "family": "monitor4",
+        "payload_bytes": 0,
+        "policies": [
+          "none"
+        ]
+      },
+      {
+        "baseline": "ext:pin",
+        "dataset": "goemotions",
+        "family": "monitor4",
+        "payload_bytes": 40000,
+        "policies": [
+          "coverage",
+          "demand_lru",
+          "exact_value",
+          "ext:age128",
+          "ext:cost32",
+          "ext:cumulative-exact",
+          "ext:pin",
+          "ext:retirement-cutoff",
+          "ext:retirement-learned",
+          "ext:retirement-pooled",
+          "ext:retirement-unweighted",
+          "ext:window96"
+        ]
+      },
+      {
+        "baseline": "all",
+        "dataset": "goemotions",
+        "family": "monitor4",
+        "payload_bytes": 100000,
+        "policies": [
+          "all"
+        ]
+      },
+      {
+        "baseline": "none",
+        "dataset": "goemotions",
+        "family": "report5",
+        "payload_bytes": 0,
+        "policies": [
+          "none"
+        ]
+      },
+      {
+        "baseline": "ext:pin",
+        "dataset": "goemotions",
+        "family": "report5",
+        "payload_bytes": 40000,
+        "policies": [
+          "coverage",
+          "demand_lru",
+          "exact_value",
+          "ext:age128",
+          "ext:cost32",
+          "ext:cumulative-exact",
+          "ext:pin",
+          "ext:retirement-cutoff",
+          "ext:retirement-learned",
+          "ext:retirement-pooled",
+          "ext:retirement-unweighted",
+          "ext:window96"
+        ]
+      },
+      {
+        "baseline": "all",
+        "dataset": "goemotions",
+        "family": "report5",
+        "payload_bytes": 100000,
+        "policies": [
+          "all"
+        ]
+      },
+      {
+        "baseline": "none",
+        "dataset": "goemotions",
+        "family": "spaced4",
+        "payload_bytes": 0,
+        "policies": [
+          "none"
+        ]
+      },
+      {
+        "baseline": "ext:pin",
+        "dataset": "goemotions",
+        "family": "spaced4",
+        "payload_bytes": 40000,
+        "policies": [
+          "coverage",
+          "demand_lru",
+          "exact_value",
+          "ext:age128",
+          "ext:cost32",
+          "ext:cumulative-exact",
+          "ext:pin",
+          "ext:retirement-cutoff",
+          "ext:retirement-learned",
+          "ext:retirement-pooled",
+          "ext:retirement-unweighted",
+          "ext:window96"
+        ]
+      },
+      {
+        "baseline": "all",
+        "dataset": "goemotions",
+        "family": "spaced4",
+        "payload_bytes": 100000,
+        "policies": [
+          "all"
+        ]
+      },
+      {
+        "baseline": "none",
+        "dataset": "goemotions",
+        "family": "var_noisy",
+        "payload_bytes": 0,
+        "policies": [
+          "none"
+        ]
+      },
+      {
+        "baseline": "ext:pin",
+        "dataset": "goemotions",
+        "family": "var_noisy",
+        "payload_bytes": 40000,
+        "policies": [
+          "coverage",
+          "demand_lru",
+          "exact_value",
+          "ext:age128",
+          "ext:cost32",
+          "ext:cumulative-exact",
+          "ext:pin",
+          "ext:retirement-cutoff",
+          "ext:retirement-learned",
+          "ext:retirement-pooled",
+          "ext:retirement-unweighted",
+          "ext:window96"
+        ]
+      },
+      {
+        "baseline": "all",
+        "dataset": "goemotions",
+        "family": "var_noisy",
+        "payload_bytes": 100000,
+        "policies": [
+          "all"
+        ]
+      },
+      {
+        "baseline": "none",
+        "dataset": "reviews",
+        "family": "monitor4",
+        "payload_bytes": 0,
+        "policies": [
+          "none"
+        ]
+      },
+      {
+        "baseline": "ext:pin",
+        "dataset": "reviews",
+        "family": "monitor4",
+        "payload_bytes": 30000,
+        "policies": [
+          "ext:cost32",
+          "ext:cumulative-exact",
+          "ext:pin",
+          "ext:retirement-cutoff",
+          "ext:retirement-pooled",
+          "ext:window96"
+        ]
+      },
+      {
+        "baseline": "ext:pin",
+        "dataset": "reviews",
+        "family": "monitor4",
+        "payload_bytes": 40000,
+        "policies": [
+          "coverage",
+          "demand_lru",
+          "exact_value",
+          "ext:age128",
+          "ext:cost32",
+          "ext:cumulative-exact",
+          "ext:pin",
+          "ext:retirement-cutoff",
+          "ext:retirement-learned",
+          "ext:retirement-pooled",
+          "ext:retirement-unweighted",
+          "ext:window96"
+        ]
+      },
+      {
+        "baseline": "ext:pin",
+        "dataset": "reviews",
+        "family": "monitor4",
+        "payload_bytes": 50000,
+        "policies": [
+          "ext:cost32",
+          "ext:cumulative-exact",
+          "ext:pin",
+          "ext:retirement-cutoff",
+          "ext:retirement-pooled",
+          "ext:window96"
+        ]
+      },
+      {
+        "baseline": "all",
+        "dataset": "reviews",
+        "family": "monitor4",
+        "payload_bytes": 100000,
+        "policies": [
+          "all"
+        ]
+      },
+      {
+        "baseline": "ext:pin",
+        "dataset": "reviews",
+        "family": "monitor4",
+        "payload_bytes": 20000,
+        "policies": [
+          "ext:cost32",
+          "ext:cumulative-exact",
+          "ext:pin",
+          "ext:retirement-cutoff",
+          "ext:retirement-pooled",
+          "ext:window96"
+        ]
+      },
+      {
+        "baseline": "none",
+        "dataset": "reviews",
+        "family": "report5",
+        "payload_bytes": 0,
+        "policies": [
+          "none"
+        ]
+      },
+      {
+        "baseline": "ext:pin",
+        "dataset": "reviews",
+        "family": "report5",
+        "payload_bytes": 30000,
+        "policies": [
+          "ext:cost32",
+          "ext:cumulative-exact",
+          "ext:pin",
+          "ext:retirement-cutoff",
+          "ext:retirement-pooled",
+          "ext:window96"
+        ]
+      },
+      {
+        "baseline": "ext:pin",
+        "dataset": "reviews",
+        "family": "report5",
+        "payload_bytes": 40000,
+        "policies": [
+          "coverage",
+          "demand_lru",
+          "exact_value",
+          "ext:age128",
+          "ext:cost32",
+          "ext:cumulative-exact",
+          "ext:pin",
+          "ext:retirement-cutoff",
+          "ext:retirement-learned",
+          "ext:retirement-pooled",
+          "ext:retirement-unweighted",
+          "ext:window96"
+        ]
+      },
+      {
+        "baseline": "ext:pin",
+        "dataset": "reviews",
+        "family": "report5",
+        "payload_bytes": 50000,
+        "policies": [
+          "ext:cost32",
+          "ext:cumulative-exact",
+          "ext:pin",
+          "ext:retirement-cutoff",
+          "ext:retirement-pooled",
+          "ext:window96"
+        ]
+      },
+      {
+        "baseline": "all",
+        "dataset": "reviews",
+        "family": "report5",
+        "payload_bytes": 100000,
+        "policies": [
+          "all"
+        ]
+      },
+      {
+        "baseline": "ext:pin",
+        "dataset": "reviews",
+        "family": "report5",
+        "payload_bytes": 20000,
+        "policies": [
+          "ext:cost32",
+          "ext:cumulative-exact",
+          "ext:pin",
+          "ext:retirement-cutoff",
+          "ext:retirement-pooled",
+          "ext:window96"
+        ]
+      },
+      {
+        "baseline": "none",
+        "dataset": "reviews",
+        "family": "spaced4",
+        "payload_bytes": 0,
+        "policies": [
+          "none"
+        ]
+      },
+      {
+        "baseline": "ext:pin",
+        "dataset": "reviews",
+        "family": "spaced4",
+        "payload_bytes": 30000,
+        "policies": [
+          "ext:cost32",
+          "ext:cumulative-exact",
+          "ext:pin",
+          "ext:retirement-cutoff",
+          "ext:retirement-pooled",
+          "ext:window96"
+        ]
+      },
+      {
+        "baseline": "ext:pin",
+        "dataset": "reviews",
+        "family": "spaced4",
+        "payload_bytes": 40000,
+        "policies": [
+          "coverage",
+          "demand_lru",
+          "exact_value",
+          "ext:age128",
+          "ext:cost32",
+          "ext:cumulative-exact",
+          "ext:pin",
+          "ext:retirement-cutoff",
+          "ext:retirement-learned",
+          "ext:retirement-pooled",
+          "ext:retirement-unweighted",
+          "ext:window96"
+        ]
+      },
+      {
+        "baseline": "ext:pin",
+        "dataset": "reviews",
+        "family": "spaced4",
+        "payload_bytes": 50000,
+        "policies": [
+          "ext:cost32",
+          "ext:cumulative-exact",
+          "ext:pin",
+          "ext:retirement-cutoff",
+          "ext:retirement-pooled",
+          "ext:window96"
+        ]
+      },
+      {
+        "baseline": "all",
+        "dataset": "reviews",
+        "family": "spaced4",
+        "payload_bytes": 100000,
+        "policies": [
+          "all"
+        ]
+      },
+      {
+        "baseline": "ext:pin",
+        "dataset": "reviews",
+        "family": "spaced4",
+        "payload_bytes": 20000,
+        "policies": [
+          "ext:cost32",
+          "ext:cumulative-exact",
+          "ext:pin",
+          "ext:retirement-cutoff",
+          "ext:retirement-pooled",
+          "ext:window96"
+        ]
+      },
+      {
+        "baseline": "none",
+        "dataset": "reviews",
+        "family": "spaced6",
+        "payload_bytes": 0,
+        "policies": [
+          "none"
+        ]
+      },
+      {
+        "baseline": "ext:pin",
+        "dataset": "reviews",
+        "family": "spaced6",
+        "payload_bytes": 40000,
+        "policies": [
+          "ext:cost32",
+          "ext:cumulative-exact",
+          "ext:pin",
+          "ext:retirement-cutoff",
+          "ext:retirement-learned",
+          "ext:retirement-pooled"
+        ]
+      },
+      {
+        "baseline": "all",
+        "dataset": "reviews",
+        "family": "spaced6",
+        "payload_bytes": 100000,
+        "policies": [
+          "all"
+        ]
+      },
+      {
+        "baseline": "none",
+        "dataset": "reviews",
+        "family": "var_noisy",
+        "payload_bytes": 0,
+        "policies": [
+          "none"
+        ]
+      },
+      {
+        "baseline": "ext:pin",
+        "dataset": "reviews",
+        "family": "var_noisy",
+        "payload_bytes": 40000,
+        "policies": [
+          "coverage",
+          "demand_lru",
+          "exact_value",
+          "ext:age128",
+          "ext:cost32",
+          "ext:cumulative-exact",
+          "ext:pin",
+          "ext:retirement-cutoff",
+          "ext:retirement-learned",
+          "ext:retirement-pooled",
+          "ext:retirement-unweighted",
+          "ext:window96"
+        ]
+      },
+      {
+        "baseline": "all",
+        "dataset": "reviews",
+        "family": "var_noisy",
+        "payload_bytes": 100000,
+        "policies": [
+          "all"
+        ]
+      }
+    ],
+    "dataset_rows": 5000,
+    "master_seed_hex": "9a68270d997f76d63f852a95acbe567a965be9c3e669b90617fbe589c51e6420",
+    "metadata_cap_bytes": 3072,
+    "packed_view_bytes": 2500,
+    "pairs_per_cell": 12,
+    "planner": "vectorized",
+    "policies": {
+      "all": {},
+      "coverage": {},
+      "demand_lru": {},
+      "exact_value": {},
+      "ext:age128": {
+        "mass": false,
+        "span": 128
+      },
+      "ext:cost32": {
+        "size": 32
+      },
+      "ext:cumulative-exact": {
+        "mass": true,
+        "span": 0
+      },
+      "ext:pin": {},
+      "ext:retirement-cutoff": {
+        "downweight": 0.15,
+        "exact_weight": true,
+        "prior": 6,
+        "rule": "cutoff",
+        "stop": 4
+      },
+      "ext:retirement-learned": {
+        "exact_weight": true,
+        "prior": 6,
+        "rule": "learned"
+      },
+      "ext:retirement-pooled": {
+        "exact_weight": true,
+        "prior": 6,
+        "rule": "pooled"
+      },
+      "ext:retirement-unweighted": {
+        "downweight": 0.15,
+        "exact_weight": false,
+        "prior": 6,
+        "rule": "cutoff",
+        "stop": 4
+      },
+      "ext:window96": {
+        "span": 96
+      },
+      "none": {}
+    },
+    "queries_per_run": 800,
+    "seed_domain": "cs50600-v2-selected-retirement:v1",
+    "source_manifest_schema": 1,
+    "storage": "packed",
+    "targets": {
+      "delta": 0.05,
+      "precision": 0.9,
+      "recall": 0.9
+    },
+    "windows": [
+      200
+    ]
+  },
+  "export_schema": 1,
+  "original_provenance": {
+    "analysis": {
+      "body_sha256": "7a901f0eff3379b108452836ef8c8f7bf96fd7235d48b0ee5b9b76b194cdd778",
+      "file_sha256": "633964a2183e2ed1dcb70d950d49e46153519586cc7382c6db6293a718a48854"
+    },
+    "design_file_sha256": "d0b6eaf41c40a3937f549d1139369f0231e3a93e878b3adbe0bf7502fca48e7b",
+    "evidence": {
+      "body_sha256": "be206addc6c53c52f394e57f2253b683b4971c2145b67cc889c501ab996ae592",
+      "file_sha256": "6a49542ebd4b87971fd69fd6356c58380babf24cb3b66469f201a61e7953ff38"
+    },
+    "input_inventory_body_sha256": "f7f2d433273bf8dfe953cbdf228462cb939b83a9a090d9031a0fb1fc5af676ee",
+    "manifest": {
+      "body_sha256": "59e1a89659c69140f01709618b749a7492d061d3d42200c60887a99d56b10edd",
+      "file_sha256": "f6bb7b08214623f3cff5e5de3e047ccc16006afceec62b41bf1f7dafbc339dee"
+    },
+    "prefix_parity": [
+      {
+        "body_sha256": "91f4b0b3561b09098d5e1c690059875e54c2a2d8fdef23b718d643aa156a7f9d",
+        "file_sha256": "f521c5e628284d1ec5bf276ab61928ed30de30a2e034499d69bdf48868cfa968",
+        "queries": 64,
+        "run_id": "189723fe316fd4a8134b6041929740a431311f7851beeeb8ae2a899f2351540a"
+      },
+      {
+        "body_sha256": "5a711324772546c4e34e6de4309151bbe99ff0f1d93906c42edab456f32bbdaf",
+        "file_sha256": "7b6f61343c4fde4713419a7a111325a786e2b6d64341bf66aae2d8123f8e4190",
+        "queries": 64,
+        "run_id": "8953d549390169979ec6539c6d2ea2acf1dedbfa80ad7aff67c27851eddb241c"
+      },
+      {
+        "body_sha256": "2f049a0c32afdb5e6016f8598938b25c1f71d8719f7a95e72e17dedc8485afff",
+        "file_sha256": "94fb11334a8e3a35f50444af0705a53b479ec3c05ac1b1ff1d600e9c73d94558",
+        "queries": 64,
+        "run_id": "c014a4eb7429d1f609c5487908c03c46f849c57c7983a9bccb31fa47f4d3025c"
+      },
+      {
+        "body_sha256": "1d97b14786a8013b8dd49e402be7669a9017c8ad63cc6aeb6280a7856e58c92d",
+        "file_sha256": "207bc3a51b3d87829ad0ce3a8cf620697d6dccd1c183a2aa1fb8cb87972247c7",
+        "queries": 64,
+        "run_id": "eb2158d1a81f357d906a290ffb6300fcfe67ee1e5cac7c69d1db2be1bca7e23c"
+      }
+    ],
+    "published_table_file_sha256": {
+      "lead-contrasts.tsv": "91d851399f1ad2566600bb2319c196fc6800974fc3ffbb0773933e3285a2a690",
+      "policy-metrics.tsv": "9fd87e3348d71524928330f79b22c7101efbe22b40dfc88d7f30d3b235420899"
+    },
+    "python_version": "3.12.12",
+    "receipt": {
+      "body_sha256": "719c2e3151af71dff62a8e4c9b72830603907b354afc901454d1867d4f8f691a",
+      "file_sha256": "2db23e4638013c58056510f9e7e58f29fe8517db5e1063a965a0e8a21b843c46"
+    },
+    "seed_record_file_sha256": "e08b9b6de2ea8f307bdda8310293b41a9549ba5caa139426ad0e13eaacda7bc8",
+    "source_file_sha256": {
+      "analysis.py": "647c24069a600ed056322c84e41baf51420c919c479f9f15db84a9f5870f1bc8",
+      "design.py": "1f5f70e155d5b6df8c8d7844abf7d96f41ea6ed89b46519e84d8529cb2d24269",
+      "protocol.md": "f9b5e6037a4d85b1291bd751bfba385d683e161645460c16649ea7d4bc45b605",
+      "retirement.py": "811ce3b9e6d4334bd3d12ce8ea38a2cd83ab974288f4f1dd6769a6cc5f8bc5f3",
+      "workload.py": "eca0ff87445b1c74658b78043969035c3a6ad62ce16058cbcf61b761c9d0691d"
+    },
+    "source_inventory_body_sha256": "ff08dc11611638b56839a13c6ea7dfb446d1b991dd57ed5387c929d4057359b7",
+    "upstream_commit": "b102ced758428a47191a2a83f1890e44bb715e41"
+  },
+  "release_asset": {
+    "bytes": 52501475,
+    "name": "v2-retirement-query-measurements.zip",
+    "query_members": {
+      "queries/goemotions-monitor4.csv": {
+        "bytes": 20871251,
+        "queries": 134400
+      },
+      "queries/goemotions-report5.csv": {
+        "bytes": 20867580,
+        "queries": 134400
+      },
+      "queries/goemotions-spaced4.csv": {
+        "bytes": 20863366,
+        "queries": 134400
+      },
+      "queries/goemotions-var_noisy.csv": {
+        "bytes": 20810916,
+        "queries": 134400
+      },
+      "queries/reviews-monitor4.csv": {
+        "bytes": 46902442,
+        "queries": 307200
+      },
+      "queries/reviews-report5.csv": {
+        "bytes": 46898802,
+        "queries": 307200
+      },
+      "queries/reviews-spaced4.csv": {
+        "bytes": 46904579,
+        "queries": 307200
+      },
+      "queries/reviews-spaced6.csv": {
+        "bytes": 11550700,
+        "queries": 76800
+      },
+      "queries/reviews-var_noisy.csv": {
+        "bytes": 20433200,
+        "queries": 134400
+      }
+    },
+    "sha256": "a53251e2868aa617a99158d0e4bff9741fba22fc85c4c83a89013fb59d081759"
+  },
+  "totals": {
+    "cells": 36,
+    "lead_contrasts": 130,
+    "original_run_json_bytes": 1475322359,
+    "policy_rows": 166,
+    "queries": 1670400,
+    "runs": 2088,
+    "traces": 108
+  }
+}

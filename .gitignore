@@ -1,0 +1,12 @@
+/.venv/
+/.pytest_cache/
+/.hypothesis/
+/runs/
+/study/runtime/data/
+/study/runtime/vendor/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+v2-retirement-query-measurements.zip
+v2-retirement-query-measurements.zip.sha256

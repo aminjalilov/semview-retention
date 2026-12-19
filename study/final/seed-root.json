@@ -1,0 +1,5 @@
+{
+  "domain": "cs50600-v2-selected-retirement:v1",
+  "master_hex": "9a68270d997f76d63f852a95acbe567a965be9c3e669b90617fbe589c51e6420",
+  "intent": "One fresh root, sampled once before generating or replaying final traces."
+}
